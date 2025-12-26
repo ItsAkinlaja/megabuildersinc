@@ -1,0 +1,208 @@
+/*-----------------------------------------------------------------------------------
+  Template Name: Simply Construction HTML Template.
+  Template URI: #
+  Description: Simply Construction is a unique website template designed in HTML with a simple & beautiful look. There is an excellent solution for creating clean, wonderful and trending material design corporate, corporate any other purposes websites.
+  Author: DevItems
+  Version: 1.0
+-------------------------------------------------------------------------------------*/
+/*
+
+
+    font-family: 'Raleway', sans-serif;
+
+    font-family: 'Open Sans', sans-serif;
+
+
+
+*/
+/*-----------------------------
+	Footer Default
+------------------------------*/
+
+.htc__footer__wrap{
+	position: relative;
+	z-index: 2;
+}
+
+.ht__address__inner {
+    display: flex;
+}
+.ht__address__details p {
+    color: #fafafa;
+    font-size: 16px;
+    font-weight: 500;
+}
+.ht__address__icon i {
+  border: 1px solid #fafafa;
+  border-radius: 100%;
+  color: #fafafa;
+  font-size: 24px;
+  height: 45px;
+  line-height: 45px;
+  text-align: center;
+  transition: all 0.4s ease 0s;
+  width: 45px;
+}
+
+.ht__address__icon.map-pin i {
+  line-height: 43px;
+}
+
+
+.ht__address__icon.glob i {
+  line-height: 43px;
+}
+
+.ht__address__details {
+  margin-top: -2px;
+}
+.htc__contact__address {
+    padding: 56px 0;
+}
+.ht__address__icon {
+    margin-right: 20px;
+    min-width: 47px;
+}
+.ht__address__inner:hover .ht__address__icon i {
+    background: #173C94 none repeat scroll 0 0;
+    border: 1px solid #173C94;
+    color: #fff;
+}
+.htc__contact__wrap {
+	display: flex;
+	justify-content: space-between;
+}
+
+.ft__title {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 28px;
+    text-transform: uppercase;
+}
+.ft__details p {
+    color: #fff;
+    font-size: 14px;
+}
+.footer__link {
+    display: flex;
+}
+.ft__menu li a {
+    color: #ffffff;
+    font-size: 14px;
+    transition: 0.4s;
+}
+.ft__menu li a:hover{
+	color: #173C94;
+}
+.footer__link ul.ft__menu + ul.ft__menu {
+    margin-left: 30px;
+}
+.ft__menu li + li {
+    padding-top: 13px;
+}
+.footer__instagram {
+    display: flex;
+    flex-flow: row wrap;
+    margin-left: -5px;
+    margin-right: -6px;
+}
+.footer__instagram li {
+    margin-bottom: 10px;
+    padding: 0 5px;
+    width: 33.33%;
+}
+.footer__instagram li a img {
+    width: 100%;
+}
+.copyright {
+    padding: 30px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #173C94 0%, #5c6bc0 50%, #173C94 100%);
+    border-top: 3px solid #ffffff;
+    box-shadow: 0 -5px 20px rgba(63, 81, 181, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.copyright::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 30%, rgba(63, 81, 181, 0.1) 50%, transparent 70%);
+    pointer-events: none;
+}
+.copyright__inner p {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 8px 0;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+}
+.copyright__inner p a {
+    color: #ffffff;
+    padding: 2px 6px;
+    text-transform: capitalize;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.copyright__inner p a:hover {
+    color: #173C94;
+    background: #ffffff;
+    border-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+    transform: translateY(-1px);
+}
+
+/* Add some decorative elements */
+.copyright__inner::before {
+    content: '✦';
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 14px;
+    z-index: 0;
+}
+
+.copyright__inner::after {
+    content: '✦';
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 14px;
+    z-index: 0;
+}
+.footer.quick__link {
+  left: 67px;
+  position: relative;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
